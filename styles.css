@@ -661,6 +661,17 @@ h1{
   margin: 0;
 }
 
+.resume-contact a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.resume-contact a:hover {
+  border-bottom-color: var(--accent);
+}
+
 .resume-section {
   margin-bottom: 34px;
   text-align: left;
